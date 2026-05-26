@@ -1,0 +1,4 @@
+bloomfocus/node_modules/
+bloomfocus/dist/
+dist/
+.env
