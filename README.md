@@ -2,6 +2,10 @@
 
 A beautiful, aesthetic productivity dashboard built with Electron — designed to keep you focused, calm, and inspired.
 
+https://udita-123.github.io/bloomfocus/
+
+
+
 <img width="1919" height="880" alt="image" src="https://github.com/user-attachments/assets/23e4cf4e-3dfb-49bd-9cb4-0a0925f32819" />
 
 <img width="1919" height="880" alt="image" src="https://github.com/user-attachments/assets/96e22e54-8bd3-4a25-8d18-7a8e32e6b248" />
